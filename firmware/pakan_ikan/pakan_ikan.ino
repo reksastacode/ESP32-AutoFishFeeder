@@ -1,12 +1,14 @@
 /*
- * PAKAN IKAN OTOMATIS — firmware utama
- * ESP32 Dev Module + OLED SSD1306 + DS18B20 + TDS + VL53L0X
- * + Servo SG90 + tombol + buzzer pasif + Telegram bot
- *
- * Serial 115200 hanya untuk log (tanpa perintah input).
- *
- * Kredensial WiFi/Telegram ada di config.h (tidak di-commit).
- * Zona waktu: WIB (UTC+7).
+1. VL53L0X (level pakan)
+- Baris 64-72: LEVEL_TABLE[] (tabel pemetaan jarak mm ke %).
+- Baris 74-76: LEVEL_STABLE_READS (3 bacaan sama), LEVEL_INVALID_READS (5 gagal), LEVEL_SAMPLES (median 5 sampel).
+- Baris 420-442: medianLevel() dan levelFromMm() (ambil median lalu cocokkan ke LEVEL_TABLE).
+2. TDS
+- Baris 268: analogSetPinAttenuation(PIN_TDS, ADC_11db); (atenuasi ADC).
+- Baris 513-532: ambil 15 sampel analogReadMilliVolts(PIN_TDS) lalu ambil median.
+- Baris 534-545: konversi ke volt, kompensasi suhu 0.02 * (tempC - 25.0), rumus polinomial ke ppm, lalu batasi 0..5000.
+3. Servo (kalibrasi mekanik)
+- Baris 105-109: SERVO_MIN_US (544), SERVO_MAX_US (2400), SERVO_HOME_DEG (0), SERVO_FEED_DEG (65), SERVO_HOLD_MS (800).
  */
 
 #include <WiFi.h>
@@ -60,6 +62,7 @@ struct LevelStep {
   uint16_t distanceMm;
   uint8_t levelPct;
 };
+
 
 const LevelStep LEVEL_TABLE[] = {
   { 85,   0 },
