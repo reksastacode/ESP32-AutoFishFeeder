@@ -2,6 +2,10 @@
 
 Rencana aktif: **breadboard biasa**. Dokumen PCB lubang disimpan sebagai arsip.
 
+Skema topologi: [`topologi_skema_breadboard.svg`](topologi_skema_breadboard.svg) · [preview PNG](topologi_skema_breadboard.png)
+
+Tabel koneksi per pin: [`Tabel_Koneksi_Pin_Pakan_Ikan.docx`](Tabel_Koneksi_Pin_Pakan_Ikan.docx)
+
 ## 1. Peta pin
 
 | Fungsi | GPIO |

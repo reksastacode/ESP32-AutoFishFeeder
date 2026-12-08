@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1150" viewBox="0 0 1600 1150">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .title { font: bold 30px Arial, Helvetica, sans-serif; fill: #0f172a; }
+      .subtitle { font: 15px Arial, Helvetica, sans-serif; fill: #64748b; }
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; }
+      .boxesp { fill: #eef6ff; stroke: #1e3a5f; stroke-width: 2.5; }
+      .modtitle { font: bold 18px Arial, Helvetica, sans-serif; fill: #0f172a; }
+      .modsub { font: 13px Arial, Helvetica, sans-serif; fill: #64748b; }
+      .pin { font: 14px Arial, Helvetica, sans-serif; fill: #0f172a; }
+      .net { font: bold 12px Arial, Helvetica, sans-serif; fill: #ffffff; text-anchor: middle; }
+      .note { font: 12px Arial, Helvetica, sans-serif; fill: #475569; }
+      .note2 { font: 11px Arial, Helvetica, sans-serif; fill: #64748b; }
+      .legend { font: 13px Arial, Helvetica, sans-serif; fill: #0f172a; }
+      .capmark { font: bold 13px Arial, Helvetica, sans-serif; fill: #0f172a; text-anchor: middle; }
+      .line { stroke: #94a3b8; stroke-width: 1.4; }
+      .line5v { stroke: #dc3545; stroke-width: 2; }
+      .line3v3 { stroke: #fd7e14; stroke-width: 2; }
+      .linegnd { stroke: #111827; stroke-width: 2; }
+      .lineds { stroke: #6f42c1; stroke-width: 2; }
+      .net5v { fill: #dc3545; }
+      .net3v3 { fill: #fd7e14; }
+      .netgnd { fill: #111827; }
+      .netsda { fill: #0d6efd; }
+      .netscl { fill: #198754; }
+      .netds { fill: #6f42c1; }
+      .nettds { fill: #8b5a2b; }
+      .netservo { fill: #d63384; }
+      .netbuzzer { fill: #6610f2; }
+      .netbutton { fill: #20c997; }
+      .netnc { fill: #6b7280; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1150"/>
+  <text class="title" x="40" y="50">Topologi Skema Rangkaian — Pakan Ikan Otomatis</text><text class="subtitle" x="40" y="80">Versi breadboard • ESP32 + OLED + VL53L0X + DS18B20 + TDS + SG90 + tombol + buzzer</text><text class="note" x="40" y="105">Label net yang sama = tersambung. Skema ini topologi net, bukan layout fisik breadboard.</text><rect class="boxesp" x="40" y="130" width="380" height="760" rx="12"/>
+  <text class="modtitle" x="60" y="160">ESP32 Dev Module</text>
+  <text class="modsub" x="60" y="182">3.3V logic • 5V input</text><text class="pin" x="60" y="235">5V</text>
+  <line class="line" x1="280" y1="230" x2="425" y2="230"/>
+  <g transform="translate(430,217)">
+    <rect class="net5v" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">+5V</text>
+  </g><text class="pin" x="60" y="290">3V3</text>
+  <line class="line" x1="280" y1="285" x2="425" y2="285"/>
+  <g transform="translate(430,272)">
+    <rect class="net3v3" x="0" y="0" width="70" height="26" rx="5"/>
+    <text class="net" x="35" y="18">+3V3</text>
+  </g><text class="pin" x="60" y="345">GND</text>
+  <line class="line" x1="280" y1="340" x2="425" y2="340"/>
+  <g transform="translate(430,327)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><text class="pin" x="60" y="400">GPIO21</text>
+  <line class="line" x1="280" y1="395" x2="425" y2="395"/>
+  <g transform="translate(430,382)">
+    <rect class="netsda" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">SDA</text>
+  </g><text class="pin" x="60" y="455">GPIO22</text>
+  <line class="line" x1="280" y1="450" x2="425" y2="450"/>
+  <g transform="translate(430,437)">
+    <rect class="netscl" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">SCL</text>
+  </g><text class="pin" x="60" y="510">GPIO4</text>
+  <line class="line" x1="280" y1="505" x2="425" y2="505"/>
+  <g transform="translate(430,492)">
+    <rect class="netds" x="0" y="0" width="85" height="26" rx="5"/>
+    <text class="net" x="42.5" y="18">DS_DATA</text>
+  </g><text class="pin" x="60" y="565">GPIO34</text>
+  <line class="line" x1="280" y1="560" x2="425" y2="560"/>
+  <g transform="translate(430,547)">
+    <rect class="nettds" x="0" y="0" width="95" height="26" rx="5"/>
+    <text class="net" x="47.5" y="18">TDS_AOUT</text>
+  </g><text class="pin" x="60" y="620">GPIO18</text>
+  <line class="line" x1="280" y1="615" x2="425" y2="615"/>
+  <g transform="translate(430,602)">
+    <rect class="netservo" x="0" y="0" width="100" height="26" rx="5"/>
+    <text class="net" x="50" y="18">SERVO_SIG</text>
+  </g><text class="pin" x="60" y="675">GPIO25</text>
+  <line class="line" x1="280" y1="670" x2="425" y2="670"/>
+  <g transform="translate(430,657)">
+    <rect class="netbuzzer" x="0" y="0" width="80" height="26" rx="5"/>
+    <text class="net" x="40" y="18">BUZZER</text>
+  </g><text class="pin" x="60" y="730">GPIO27</text>
+  <line class="line" x1="280" y1="725" x2="425" y2="725"/>
+  <g transform="translate(430,712)">
+    <rect class="netbutton" x="0" y="0" width="80" height="26" rx="5"/>
+    <text class="net" x="40" y="18">BUTTON</text>
+  </g><text class="note" x="60" y="810">GND: semua ground common</text><text class="note" x="60" y="830">di pin GND ESP32 (star ground).</text><text class="note" x="60" y="855">5V hanya untuk servo.</text><rect class="box" x="940" y="130" width="320" height="210" rx="12"/>
+  <text class="modtitle" x="960" y="160">Distribusi Daya</text>
+  <text class="modsub" x="960" y="182">Adaptor 5V 3A via USB</text><g transform="translate(960,200)">
+    <rect class="net5v" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">+5V</text>
+  </g><text class="note" x="1030" y="217">servo + kapasitor 1000µF</text><g transform="translate(960,230)">
+    <rect class="net3v3" x="0" y="0" width="70" height="26" rx="5"/>
+    <text class="net" x="35" y="18">+3V3</text>
+  </g><text class="note" x="1040" y="247">OLED, VL53, DS18B20, TDS</text><g transform="translate(960,260)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><text class="note" x="1030" y="277">semua modul, common</text><text class="note" x="960" y="300">Jangan 5V ke sensor 3.3V.</text><text class="note" x="960" y="318">Servo hanya dari rel 5V.</text><rect class="box" x="580" y="130" width="320" height="200" rx="12"/>
+  <text class="modtitle" x="600" y="160">OLED SSD1306</text>
+  <text class="modsub" x="600" y="182">I2C 0x3C / 0x3D</text><text class="pin" x="600" y="215">VCC</text>
+  <line class="line" x1="700" y1="210" x2="785" y2="210"/>
+  <g transform="translate(790,197)">
+    <rect class="net3v3" x="0" y="0" width="70" height="26" rx="5"/>
+    <text class="net" x="35" y="18">+3V3</text>
+  </g><text class="pin" x="600" y="245">GND</text>
+  <line class="line" x1="700" y1="240" x2="785" y2="240"/>
+  <g transform="translate(790,227)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><text class="pin" x="600" y="275">SDA</text>
+  <line class="line" x1="700" y1="270" x2="785" y2="270"/>
+  <g transform="translate(790,257)">
+    <rect class="netsda" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">SDA</text>
+  </g><text class="pin" x="600" y="305">SCL</text>
+  <line class="line" x1="700" y1="300" x2="785" y2="300"/>
+  <g transform="translate(790,287)">
+    <rect class="netscl" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">SCL</text>
+  </g><rect class="box" x="580" y="350" width="320" height="250" rx="12"/>
+  <text class="modtitle" x="600" y="380">VL53L0X ToF</text>
+  <text class="modsub" x="600" y="402">I2C 0x29 • 3.3V only</text><text class="pin" x="600" y="435">VIN</text>
+  <line class="line" x1="700" y1="430" x2="785" y2="430"/>
+  <g transform="translate(790,417)">
+    <rect class="net3v3" x="0" y="0" width="70" height="26" rx="5"/>
+    <text class="net" x="35" y="18">+3V3</text>
+  </g><text class="pin" x="600" y="465">GND</text>
+  <line class="line" x1="700" y1="460" x2="785" y2="460"/>
+  <g transform="translate(790,447)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><text class="pin" x="600" y="495">SDA</text>
+  <line class="line" x1="700" y1="490" x2="785" y2="490"/>
+  <g transform="translate(790,477)">
+    <rect class="netsda" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">SDA</text>
+  </g><text class="pin" x="600" y="525">SCL</text>
+  <line class="line" x1="700" y1="520" x2="785" y2="520"/>
+  <g transform="translate(790,507)">
+    <rect class="netscl" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">SCL</text>
+  </g><text class="pin" x="600" y="555">XSHUT</text>
+  <line class="line" x1="700" y1="550" x2="785" y2="550"/>
+  <g transform="translate(790,537)">
+    <rect class="net3v3" x="0" y="0" width="70" height="26" rx="5"/>
+    <text class="net" x="35" y="18">+3V3</text>
+  </g><text class="note" x="600" y="585">GPIO/INT: NC • XSHUT jangan ke GND.</text><rect class="box" x="580" y="620" width="320" height="210" rx="12"/>
+  <text class="modtitle" x="600" y="650">DS18B20 + Terminal Block</text>
+  <text class="modsub" x="600" y="672">Probe suhu air • 3 kabel</text><text class="pin" x="600" y="705">1 VCC</text>
+  <line class="line" x1="700" y1="700" x2="785" y2="700"/>
+  <g transform="translate(790,687)">
+    <rect class="net3v3" x="0" y="0" width="70" height="26" rx="5"/>
+    <text class="net" x="35" y="18">+3V3</text>
+  </g><text class="pin" x="600" y="735">2 DATA</text>
+  <line class="line" x1="700" y1="730" x2="785" y2="730"/>
+  <g transform="translate(790,717)">
+    <rect class="netds" x="0" y="0" width="85" height="26" rx="5"/>
+    <text class="net" x="42.5" y="18">DS_DATA</text>
+  </g><text class="pin" x="600" y="765">3 GND</text>
+  <line class="line" x1="700" y1="760" x2="785" y2="760"/>
+  <g transform="translate(790,747)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><text class="note" x="600" y="800">Pull-up 4.7k antara DATA dan 3V3.</text><text class="note" x="600" y="820">Probe saja yang boleh masuk air.</text><rect class="box" x="580" y="850" width="320" height="178" rx="12"/>
+  <text class="modtitle" x="600" y="880">TDS Meter V1.0</text>
+  <text class="modsub" x="600" y="902">AOUT ke GPIO34</text><text class="pin" x="600" y="935">VCC</text>
+  <line class="line" x1="700" y1="930" x2="785" y2="930"/>
+  <g transform="translate(790,917)">
+    <rect class="net3v3" x="0" y="0" width="70" height="26" rx="5"/>
+    <text class="net" x="35" y="18">+3V3</text>
+  </g><text class="pin" x="600" y="965">GND</text>
+  <line class="line" x1="700" y1="960" x2="785" y2="960"/>
+  <g transform="translate(790,947)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><text class="pin" x="600" y="995">AOUT</text>
+  <line class="line" x1="700" y1="990" x2="785" y2="990"/>
+  <g transform="translate(790,977)">
+    <rect class="nettds" x="0" y="0" width="95" height="26" rx="5"/>
+    <text class="net" x="47.5" y="18">TDS_AOUT</text>
+  </g><text class="note" x="600" y="1012">GPIO34 input-only • AOUT ≤3.3V • probe saja.</text><rect class="box" x="940" y="350" width="320" height="245" rx="12"/>
+  <text class="modtitle" x="960" y="380">Servo SG90 + Kapasitor</text>
+  <text class="modsub" x="960" y="402">5V • signal 3.3V</text><text class="pin" x="960" y="440">S</text>
+  <line class="line" x1="1000" y1="435" x2="1050" y2="435"/>
+  <g transform="translate(1055,422)">
+    <rect class="netservo" x="0" y="0" width="65" height="26" rx="5"/>
+    <text class="net" x="32.5" y="18">SERVO_SIG</text>
+  </g><text class="pin" x="960" y="475">+</text>
+  <line class="line" x1="1000" y1="470" x2="1050" y2="470"/>
+  <g transform="translate(1055,457)">
+    <rect class="net5v" x="0" y="0" width="50" height="26" rx="5"/>
+    <text class="net" x="25" y="18">+5V</text>
+  </g><text class="pin" x="960" y="510">−</text>
+  <line class="line" x1="1000" y1="505" x2="1050" y2="505"/>
+  <g transform="translate(1055,492)">
+    <rect class="netgnd" x="0" y="0" width="50" height="26" rx="5"/>
+    <text class="net" x="25" y="18">GND</text>
+  </g><line x1="1105" y1="475" x2="1125" y2="475" class="line5v"/><line x1="1125" y1="475" x2="1125" y2="487" class="line5v"/><line x1="1115" y1="487" x2="1165" y2="487" class="line5v"/><line x1="1115" y1="499" x2="1165" y2="499" class="linegnd"/><line x1="1125" y1="499" x2="1125" y2="510" class="linegnd"/><line x1="1105" y1="510" x2="1125" y2="510" class="linegnd"/><text class="note2" x="1175" y="496">1000 µF</text><text class="note" x="960" y="550">Stripe di badan = negatif.</text><text class="note" x="960" y="570">Tempatkan dekat header servo.</text><rect class="box" x="940" y="620" width="320" height="140" rx="12"/>
+  <text class="modtitle" x="960" y="650">Buzzer Pasif</text>
+  <text class="modsub" x="960" y="672">220Ω seri opsional jika magnetic</text><text class="pin" x="960" y="705">+</text>
+  <line class="line" x1="1000" y1="700" x2="1080" y2="700"/>
+  <g transform="translate(1085,687)">
+    <rect class="netbuzzer" x="0" y="0" width="80" height="26" rx="5"/>
+    <text class="net" x="40" y="18">BUZZER</text>
+  </g><text class="pin" x="960" y="735">−</text>
+  <line class="line" x1="1000" y1="730" x2="1080" y2="730"/>
+  <g transform="translate(1085,717)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><rect class="box" x="940" y="780" width="320" height="150" rx="12"/>
+  <text class="modtitle" x="960" y="810">Tombol 4 Kaki</text>
+  <text class="modsub" x="960" y="832">INPUT_PULLUP • kaki diagonal</text><text class="pin" x="960" y="865">Kaki 1</text>
+  <line class="line" x1="1000" y1="860" x2="1080" y2="860"/>
+  <g transform="translate(1085,847)">
+    <rect class="netbutton" x="0" y="0" width="80" height="26" rx="5"/>
+    <text class="net" x="40" y="18">BUTTON</text>
+  </g><text class="pin" x="960" y="895">Kaki 2</text>
+  <line class="line" x1="1000" y1="890" x2="1080" y2="890"/>
+  <g transform="translate(1085,877)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><text class="note" x="960" y="920">Satu kaki GPIO27, satu kaki GND.</text><rect class="box" x="1300" y="130" width="260" height="400" rx="12"/>
+  <text class="modtitle" x="1320" y="160">Detail Pull-up DS18B20</text>
+  <text class="modsub" x="1320" y="182">4.7 kΩ antara VCC dan DATA</text><g transform="translate(1320,200)">
+    <rect class="net3v3" x="0" y="0" width="70" height="26" rx="5"/>
+    <text class="net" x="35" y="18">+3V3</text>
+  </g><line x1="1390" y1="213" x2="1540" y2="213" class="line3v3"/><text class="note2" x="1470" y="205">VCC (1)</text><g transform="translate(1320,295)">
+    <rect class="netds" x="0" y="0" width="80" height="26" rx="5"/>
+    <text class="net" x="40" y="18">GPIO4</text>
+  </g><line x1="1400" y1="308" x2="1540" y2="308" class="lineds"/><text class="note2" x="1470" y="300">DATA (2)</text><g transform="translate(1320,360)">
+    <rect class="netgnd" x="0" y="0" width="60" height="26" rx="5"/>
+    <text class="net" x="30" y="18">GND</text>
+  </g><line x1="1380" y1="373" x2="1540" y2="373" class="linegnd"/><text class="note2" x="1470" y="365">GND (3)</text><line x1="1420" y1="213" x2="1420" y2="235" class="line3v3"/><rect x="1405" y="235" width="30" height="50" rx="3" fill="#ffffff" stroke="#334155" stroke-width="2"/><line x1="1420" y1="285" x2="1420" y2="308" class="lineds"/><text class="note" x="1445" y="265">4.7k</text><circle cx="1420" cy="213" r="4" fill="#fd7e14"/><circle cx="1420" cy="308" r="4" fill="#6f42c1"/><text class="note" x="1320" y="420">Resistor parallel VCC–DATA.</text><text class="note" x="1320" y="440">Bukan seri, bukan ke GND.</text><text class="note" x="1320" y="470">Terminal: 1=VCC, 2=DATA, 3=GND.</text><text class="note" x="1320" y="490">Cukup satu pull-up per bus.</text><rect class="box" x="1300" y="555" width="260" height="320" rx="12"/>
+  <text class="modtitle" x="1320" y="585">Catatan</text>
+  <text class="modsub" x="1320" y="607">Titik rawan wiring</text><text class="note" x="1320" y="645">• OLED &amp; VL53L0X berbagi SDA/SCL.</text><text class="note" x="1320" y="669">• VL53L0X 3.3V only; XSHUT→3V3.</text><text class="note" x="1320" y="693">• TDS VCC 3.3V; AOUT ≤3.3V.</text><text class="note" x="1320" y="717">• Servo hanya dari rel 5V.</text><text class="note" x="1320" y="741">• Kapasitor: stripe = negatif.</text><text class="note" x="1320" y="765">• Tombol pakai kaki diagonal.</text><text class="note" x="1320" y="789">• GND semua modul harus common.</text><text class="note" x="1320" y="824">SDA/SCL = bus I2C bersama.</text><text class="note" x="1320" y="842">Semua label net sama = tersambung.</text><text class="legend" x="40" y="1058">Legenda:</text><g transform="translate(100,1040)">
+    <rect class="net5v" x="0" y="0" width="55" height="26" rx="5"/>
+    <text class="net" x="27.5" y="18">+5V</text>
+  </g><g transform="translate(220,1040)">
+    <rect class="net3v3" x="0" y="0" width="65" height="26" rx="5"/>
+    <text class="net" x="32.5" y="18">+3V3</text>
+  </g><g transform="translate(350,1040)">
+    <rect class="netgnd" x="0" y="0" width="55" height="26" rx="5"/>
+    <text class="net" x="27.5" y="18">GND</text>
+  </g><g transform="translate(470,1040)">
+    <rect class="netsda" x="0" y="0" width="55" height="26" rx="5"/>
+    <text class="net" x="27.5" y="18">SDA</text>
+  </g><g transform="translate(590,1040)">
+    <rect class="netscl" x="0" y="0" width="55" height="26" rx="5"/>
+    <text class="net" x="27.5" y="18">SCL</text>
+  </g><g transform="translate(710,1040)">
+    <rect class="netds" x="0" y="0" width="80" height="26" rx="5"/>
+    <text class="net" x="40" y="18">DS_DATA</text>
+  </g><g transform="translate(850,1040)">
+    <rect class="nettds" x="0" y="0" width="90" height="26" rx="5"/>
+    <text class="net" x="45" y="18">TDS_AOUT</text>
+  </g><g transform="translate(100,1080)">
+    <rect class="netservo" x="0" y="0" width="95" height="26" rx="5"/>
+    <text class="net" x="47.5" y="18">SERVO_SIG</text>
+  </g><g transform="translate(260,1080)">
+    <rect class="netbuzzer" x="0" y="0" width="75" height="26" rx="5"/>
+    <text class="net" x="37.5" y="18">BUZZER</text>
+  </g><g transform="translate(400,1080)">
+    <rect class="netbutton" x="0" y="0" width="75" height="26" rx="5"/>
+    <text class="net" x="37.5" y="18">BUTTON</text>
+  </g><g transform="translate(540,1080)">
+    <rect class="netnc" x="0" y="0" width="50" height="26" rx="5"/>
+    <text class="net" x="25" y="18">NC</text>
+  </g><text class="note" x="700" y="1098">Garis + label net yang sama = tersambung.</text>
+</svg>

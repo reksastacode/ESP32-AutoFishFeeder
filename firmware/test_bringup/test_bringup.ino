@@ -80,7 +80,7 @@ int servoChannel = -1;
 const int SERVO_MIN_US   = 544;   // aman untuk SG90
 const int SERVO_MAX_US   = 2400;
 const int SERVO_HOME_DEG = 0;     // ubah sesuai posisi rail
-const int SERVO_FEED_DEG = 90;    // ubah sesuai langkah rail
+const int SERVO_FEED_DEG = 65;    // ubah sesuai langkah rail
 
 // ---------------- BUZZER ----------------
 const uint8_t  BUZZER_LEDC_CHANNEL = 15;
