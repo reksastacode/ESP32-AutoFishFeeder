@@ -180,7 +180,7 @@ Pasang **ESP32 by Espressif Systems** di Arduino IDE, lalu pasang library beriku
 | ESP32 core | 3.3.12 |
 | Adafruit SSD1306 | terbaru |
 | Adafruit GFX Library | terbaru |
-| Adafruit VL53L0X | 1.2.5 |
+| Adafruit_VL53L0X | 1.2.5 |
 | OneWire | terbaru |
 | DallasTemperature | terbaru |
 | ESP32Servo | terbaru |

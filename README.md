@@ -180,7 +180,7 @@ Install **ESP32 by Espressif Systems** in the Arduino IDE, then install these li
 | ESP32 core | 3.3.12 |
 | Adafruit SSD1306 | latest |
 | Adafruit GFX Library | latest |
-| Adafruit VL53L0X | 1.2.5 |
+| Adafruit_VL53L0X | 1.2.5 |
 | OneWire | latest |
 | DallasTemperature | latest |
 | ESP32Servo | latest |

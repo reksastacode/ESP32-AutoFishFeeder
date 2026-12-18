@@ -13,7 +13,7 @@ Terpasang di Arduino IDE:
 |---|---|
 | ESP32 core | 3.3.12 |
 | Adafruit SSD1306 + GFX | - |
-| Adafruit VL53L0X | 1.2.5 |
+| Adafruit_VL53L0X | 1.2.5 |
 | OneWire + DallasTemperature | - |
 | ESP32Servo | - |
 | UniversalTelegramBot | 1.3.0 |

@@ -48,7 +48,7 @@ The firmware depends on third-party Arduino libraries that are installed separat
 |---|---|
 | [Adafruit SSD1306](https://github.com/adafruit/Adafruit_SSD1306) | OLED display driver |
 | [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) | Graphics primitives |
-| [Adafruit VL53L0X](https://github.com/adafruit/Adafruit_VL53L0X) | Time-of-flight distance sensor |
+| [Adafruit_VL53L0X](https://github.com/adafruit/Adafruit_VL53L0X) | Time-of-flight distance sensor |
 | [OneWire](https://github.com/PaulStoffregen/OneWire) | 1-Wire bus |
 | [DallasTemperature](https://github.com/milesburton/Arduino-Temperature-Control-Library) | DS18B20 temperature sensor |
 | [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) | Servo control for ESP32 |

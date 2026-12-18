@@ -20,7 +20,7 @@ Before uploading, create `pakan_ikan/config.h` from `pakan_ikan/config.example.h
 | ESP32 core (Espressif Systems) | 3.3.12 |
 | Adafruit SSD1306 | latest |
 | Adafruit GFX Library | latest |
-| Adafruit VL53L0X | 1.2.5 |
+| Adafruit_VL53L0X | 1.2.5 |
 | OneWire | latest |
 | DallasTemperature | latest |
 | ESP32Servo | latest |
@@ -43,7 +43,7 @@ arduino-cli core install esp32:esp32 \
   --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
 
 arduino-cli lib install "Adafruit SSD1306" "Adafruit GFX Library" \
-  "Adafruit VL53L0X" "OneWire" "DallasTemperature" "ESP32Servo" \
+  "Adafruit_VL53L0X" "OneWire" "DallasTemperature" "ESP32Servo" \
   "UniversalTelegramBot" "ArduinoJson"
 
 cp pakan_ikan/config.example.h pakan_ikan/config.h
