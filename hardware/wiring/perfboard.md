@@ -1,11 +1,12 @@
 # Wiring PCB Lubang — Pakan Ikan Otomatis
 
-> **Arsip:** rencana aktif sekarang memakai breadboard. Lihat [`WIRING_BREADBOARD.md`](WIRING_BREADBOARD.md).
+> **Arsip:** rencana aktif sekarang memakai breadboard. Lihat [`breadboard.md`](breadboard.md).
+> Bagian dari [dokumentasi hardware](../README.md).
 
 Dokumen ini untuk versi yang sudah disolder di **PCB lubang (perfboard)**.
 Semua modul memakai header agar bisa dilepas-pasang.
 
-Skema visual: [`wiring_pcb_lubang.svg`](wiring_pcb_lubang.svg) — preview PNG: [`wiring_pcb_lubang.png`](wiring_pcb_lubang.png)
+Skema visual: [`perfboard-wiring.svg`](perfboard-wiring.svg) — preview PNG: [`perfboard-wiring.png`](perfboard-wiring.png)
 
 ---
 
@@ -58,7 +59,7 @@ Tombol kaki 2 ──────────── GND
 
 ## 2. Skema visual
 
-Buka file [`wiring_pcb_lubang.svg`](wiring_pcb_lubang.svg) di browser.
+Buka file [`perfboard-wiring.svg`](perfboard-wiring.svg) di browser.
 Skema memakai **label net**:
 
 - `+5V` = jalur 5 V servo

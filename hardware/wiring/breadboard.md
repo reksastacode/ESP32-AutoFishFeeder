@@ -1,10 +1,10 @@
 # Wiring Breadboard — Pakan Ikan Otomatis
 
-Rencana aktif: **breadboard biasa**. Dokumen PCB lubang disimpan sebagai arsip.
+> Bagian dari [dokumentasi hardware](../README.md). Rencana aktif: **breadboard biasa**. Dokumen PCB lubang disimpan sebagai arsip.
 
-Skema topologi: [`topologi_skema_breadboard.svg`](topologi_skema_breadboard.svg) · [preview PNG](topologi_skema_breadboard.png)
+Skema topologi: [`breadboard-topology.svg`](breadboard-topology.svg) · [preview PNG](breadboard-topology.png)
 
-Tabel koneksi per pin: [`Tabel_Koneksi_Pin_Pakan_Ikan.docx`](Tabel_Koneksi_Pin_Pakan_Ikan.docx)
+Tabel koneksi per pin: [`tabel-koneksi-pin.docx`](../reference/tabel-koneksi-pin.docx)
 
 ## 1. Peta pin
 

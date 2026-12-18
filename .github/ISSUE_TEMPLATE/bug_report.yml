@@ -1,0 +1,77 @@
+name: Bug report
+description: Report a firmware, wiring, or documentation problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        **Do not include Wi-Fi passwords, Telegram bot tokens, or real chat IDs.** Remove them from logs and screenshots before posting.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen.
+      placeholder: When I send /feed confirm, the servo does not move...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps so the problem can be reproduced.
+      placeholder: |
+        1. Power on the ESP32
+        2. Send /feed
+        3. Send /feed confirm
+        4. Observe...
+    validations:
+      required: true
+
+  - type: input
+    id: board
+    attributes:
+      label: Board and ESP32 core version
+      placeholder: ESP32 Dev Module, core 3.3.12
+
+  - type: dropdown
+    id: sketch
+    attributes:
+      label: Which sketch?
+      options:
+        - firmware/pakan_ikan (main firmware)
+        - firmware/test_bringup (bring-up test)
+        - Documentation or wiring
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: serial-log
+    attributes:
+      label: Serial Monitor log
+      description: Paste the log at 115200 baud, with credentials removed.
+      render: text
+
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware details
+      description: Power supply, sensor modules, servo, capacitor, board type, and any wiring changes.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and documentation first.
+          required: true
+        - label: I removed all credentials from logs, screenshots, and configuration snippets.
+          required: true
+        - label: I am using the latest version of the firmware from the main branch.
+          required: false

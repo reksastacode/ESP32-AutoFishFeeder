@@ -1,11 +1,26 @@
-# Dokumentasi Rancangan Proyek IoT
+# Design Document — Pakan Ikan Otomatis dengan Kendali Bot Telegram
 
-# Pakan Ikan Otomatis dengan Kendali Melalui Bot Telegram
-
-> **Status dokumen:** Rancangan awal proyek  
+> **Status dokumen:** Rancangan awal proyek. Perilaku firmware yang sudah diimplementasikan ada di [`firmware/pakan_ikan/README.md`](../firmware/pakan_ikan/README.md).
 > **Mikrokontroler:** ESP32 Dev Module  
 > **Platform kendali jarak jauh:** Telegram Bot  
 > **Media pemantauan lokal:** OLED 0.96 inci
+
+## Daftar Isi
+
+1. [Gambaran Umum Proyek](#1-gambaran-umum-proyek)
+2. [Tujuan Proyek](#2-tujuan-proyek)
+3. [Komponen dan Fungsinya](#3-komponen-dan-fungsinya)
+4. [Arsitektur Sistem](#4-arsitektur-sistem)
+5. [Mekanisme Pemberian Pakan](#5-mekanisme-pemberian-pakan)
+6. [Alur Kerja Sistem Secara Keseluruhan](#6-alur-kerja-sistem-secara-keseluruhan)
+7. [Rancangan Perintah Bot Telegram](#7-rancangan-perintah-bot-telegram)
+8. [Informasi pada OLED](#8-informasi-pada-oled)
+9. [Rekomendasi Awal Pengawatan](#9-rekomendasi-awal-pengawatan)
+10. [Catatan Catu Daya dan Perlindungan Rangkaian](#10-catatan-catu-daya-dan-perlindungan-rangkaian)
+11. [Hal yang Perlu Diperhatikan dalam Implementasi](#11-hal-yang-perlu-diperhatikan-dalam-implementasi)
+12. [Pengembangan Lanjutan](#12-pengembangan-lanjutan)
+13. [Kesimpulan](#13-kesimpulan)
+14. [Ringkasan Spesifikasi Rancangan](#14-ringkasan-spesifikasi-rancangan)
 
 ## 1. Gambaran Umum Proyek
 

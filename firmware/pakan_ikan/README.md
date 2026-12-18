@@ -1,5 +1,7 @@
 # Pakan Ikan Otomatis — Firmware Utama
 
+> Bagian dari [ESP32 Auto Fish Feeder](../../README.md) · [Dokumentasi hardware](../../hardware/README.md) · [Kalibrasi](../../docs/CALIBRATION.md) · [Troubleshooting](../../docs/TROUBLESHOOTING.md)
+
 ESP32 Dev Module + OLED SSD1306 + DS18B20 + TDS Meter + VL53L0X + SG90 + tombol + buzzer.
 Kontrol lokal lewat tombol, kontrol jarak jauh lewat Telegram.
 
@@ -19,8 +21,14 @@ Terpasang di Arduino IDE:
 
 ## 2. config.h
 
+```powershell
+# Windows PowerShell
+Copy-Item firmware\pakan_ikan\config.example.h firmware\pakan_ikan\config.h
+```
+
 ```bash
-copy firmware\pakan_ikan\config.example.h firmware\pakan_ikan\config.h
+# Linux / macOS
+cp firmware/pakan_ikan/config.example.h firmware/pakan_ikan/config.h
 ```
 
 Isi empat nilai:
@@ -31,6 +39,8 @@ Isi empat nilai:
 #define BOT_TOKEN       "123456:ABC..."
 #define ALLOWED_CHAT_ID "123456789"
 ```
+
+> **Keamanan:** `config.h` sudah di-ignore oleh git. Jangan pernah commit file ini. Kalau token bot bocor, revoke lewat `/revoke` di BotFather lalu ganti `BOT_TOKEN`. ESP32 hanya mendukung Wi-Fi 2,4 GHz.
 
 
 ## 3. Bot Telegram
@@ -157,3 +167,12 @@ Tetap ada setelah listrik mati. Reset penuh: hapus NVS lewat `esptool erase_flas
 - Servo diberi peringatan buzzer ±2 detik sebelum bergerak.
 - Servo hanya di-attach saat bergerak, lalu dilepas agar tidak bergetar.
 - Jika level sering salah saat penuh, sensor terlalu dekat ke permukaan pakan (idealnya >40 mm).
+
+## 11. Dokumentasi Terkait
+
+- [Wiring breadboard](../../hardware/wiring/breadboard.md)
+- [Wiring PCB lubang (arsip)](../../hardware/wiring/perfboard.md)
+- [Panduan kalibrasi](../../docs/CALIBRATION.md)
+- [Troubleshooting](../../docs/TROUBLESHOOTING.md)
+- [Sketch test bring-up](../test_bringup/README.md)
+- [Dokumen rancangan](../../docs/DESIGN.md)

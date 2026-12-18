@@ -1,0 +1,44 @@
+name: Feature request
+description: Suggest an improvement or new feature for the feeder.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem would this feature solve?
+      placeholder: I want to give a smaller portion when feeding...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe how you think it should work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any other approaches or workarounds you have tried.
+
+  - type: textarea
+    id: hardware-impact
+    attributes:
+      label: Hardware or safety impact
+      description: Does this require new parts, wiring changes, or affect food/water safety?
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked the roadmap and existing issues for duplicates.
+          required: true
+        - label: I did not include any credentials or private data.
+          required: true

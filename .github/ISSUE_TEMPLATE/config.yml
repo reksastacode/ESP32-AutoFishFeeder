@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/reksastacode/ESP32-AutoFishFeeder#documentation
+    about: Read the setup, wiring, calibration, and troubleshooting docs first.
+  - name: Troubleshooting guide
+    url: https://github.com/reksastacode/ESP32-AutoFishFeeder/blob/main/docs/TROUBLESHOOTING.md
+    about: Common hardware, Wi-Fi, Telegram, and scheduler problems.
+  - name: Security issue
+    url: https://github.com/reksastacode/ESP32-AutoFishFeeder/security/advisories/new
+    about: Report vulnerabilities privately, not as a public issue.

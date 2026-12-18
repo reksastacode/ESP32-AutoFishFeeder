@@ -1,10 +1,12 @@
 # Test Bring-Up — Pakan Ikan Otomatis
 
+> Bagian dari [ESP32 Auto Fish Feeder](../../README.md) · [Dokumentasi hardware](../../hardware/README.md) · [Troubleshooting](../../docs/TROUBLESHOOTING.md)
+
 Sketch untuk mengetes komponen yang sudah terpasang di breadboard atau PCB lubang:
 
-Wiring breadboard: [`../../hardware/WIRING_BREADBOARD.md`](../../hardware/WIRING_BREADBOARD.md)
+Wiring breadboard: [`../../hardware/wiring/breadboard.md`](../../hardware/wiring/breadboard.md)
 
-Wiring PCB lubang (arsip): [`../../hardware/WIRING_PCB_LUBANG.md`](../../hardware/WIRING_PCB_LUBANG.md)
+Wiring PCB lubang (arsip): [`../../hardware/wiring/perfboard.md`](../../hardware/wiring/perfboard.md)
 
 - ESP32 Dev Module
 - OLED SSD1306 0.96" (I2C)
@@ -160,67 +162,14 @@ const int SERVO_FEED_DEG = 90;
 
 ## 8. Troubleshooting
 
-### OLED tidak terdeteksi
-- Cek VCC 3.3 V dan GND.
-- Cek SDA/SCL tidak tertukar.
-- Coba alamat 0x3D (sketch sudah mencoba).
-- Pastikan modul OLED memang I2C, bukan SPI.
+Panduan lengkap ada di [`../../docs/TROUBLESHOOTING.md`](../../docs/TROUBLESHOOTING.md), mencakup OLED, VL53L0X, DS18B20, TDS, servo, buzzer, tombol, Wi-Fi, Telegram, jadwal, dan reset NVS.
 
-### VL53L0X tidak terdeteksi / `v` gagal
-- Cek VIN/VCC di **3,3 V**, bukan 5 V.
-- Cek GND common dengan ESP32.
-- Cek SDA ke GPIO21 dan SCL ke GPIO22, jangan tertukar.
-- Kalau ada pin XSHUT, hubungkan ke **3,3 V**; jangan ke GND.
-- Pastikan alamat `0x29` muncul saat menu `i`.
-- Kabel I2C sebaiknya pendek; jauhkan dari kabel servo.
-- Kalau `0x29` muncul tetapi `v` menghasilkan `out of range`, hadapkan sensor ke objek pada jarak 5–50 cm.
+Kalau servo tidak bergerak, tekan `s` lalu cek Serial Monitor. Output yang diharapkan:
 
-### DS18B20 membaca -127 °C
-- Cek VCC, GND, DATA.
-- Cek pull-up 4,7 kΩ antara DATA dan 3,3 V. Kalau tidak ada, dua 10 kΩ paralel (= 5 kΩ) bisa dipakai.
-- Untuk probe + terminal block: pastikan resistor tidak seri dengan DATA dan tidak terpasang ke GND.
-- Coba kabel lebih pendek.
-
-### TDS selalu 0 atau mentok
-- Cek AOUT ke GPIO34.
-- Cek VCC/GND module.
-- Pastikan probe tercelup, bukan board module.
-- Coba pindah VCC TDS ke 5 V **hanya jika** output module memang 0–2.3 V. Jangan sampai AOUT >3.3 V.
-- Tanpa larutan kalibrasi, nilai ppm hanya estimasi.
-
-### Servo tidak bergerak sama sekali
-- Tekan `s`, lalu cek Serial Monitor. Harus muncul:
-  ```text
-  Servo: signal GPIO18, attach channel=0, attached=YA
-  Servo: PWM freq=50 Hz (harus 50 Hz)
-  ```
-- Kalau `attached=TIDAK`, cek kabel signal servo ke **GPIO18**.
-- Kalau `PWM freq` bukan 50 Hz (misalnya 2000 Hz), berarti channel LEDC bentrok dengan buzzer. Sketch terbaru sudah memakai channel 15 untuk buzzer dan melepasnya setelah beep; upload ulang sketch terbaru.
-- Kalau sudah 50 Hz tetapi servo tetap diam:
-  - Cek urutan kabel servo: **cokelat/hitam = GND**, **merah = 5 V**, **oranye/kuning = signal GPIO18**.
-  - Pastikan kabel merah ke **5 V**, bukan 3.3 V.
-  - Pastikan GND servo dan GND ESP32 tersambung (common ground).
-  - Cek polaritas kapasitor 1000 µF. Kalau terbalik, lepas daya segera.
-  - Coba catu servo dari adaptor 5 V 3 A, bukan dari port USB komputer.
-  - Dengan daya mati, coba putar horn servo dengan tangan. Kalau macet, gear/mekanisme bermasalah.
-
-### Servo jitter / ESP32 reset
-- Cek ground servo dan ESP32 common.
-- Cek polaritas kapasitor 1000 µF.
-- Pastikan kapasitor dekat konektor servo.
-- Cek kabel USB/adaptor; coba kabel lebih tebal/pendek.
-- Jalankan `s` (gerak pelan), bukan `x`.
-- Kalau tetap reset, coba catu servo dari adaptor 5 V terpisah (kalau ada) dengan ground common.
-
-### Buzzer tidak bunyi
-- Cek polaritas.
-- Coba tambah resistor 220 Ω seri kalau buzzer magnetic.
-- Pastikan buzzer pasif; kalau active, `ledcWriteTone` mungkin tetap bunyi, tetapi karakter berbeda.
-- Cek jumper ke GPIO25.
-
-### Tombol selalu terbaca TEKAN
-- Kemungkinan memakai dua kaki yang sepasang internal. Pakai dua kaki diagonal.
-- Cek satu kaki ke GPIO27, satu ke GND.
+```text
+Servo: signal GPIO18, attach channel=0, attached=YA
+Servo: PWM freq=50 Hz (harus 50 Hz)
+```
 
 ## 9. Catatan
 
@@ -229,3 +178,12 @@ const int SERVO_FEED_DEG = 90;
 - Servo tidak di-attach saat boot supaya tidak ada gerakan tak terduga. Servo baru bergerak saat perintah `s`, `f`, atau `x`.
 - Jangan menaruh ESP32, OLED, module TDS, atau module DS18B20 di dalam air. Hanya probe TDS dan probe DS18B20 yang boleh masuk air.
 - Kalau servo berdengung keras atau mekanisme macet, lepas daya servo segera.
+
+## 10. Dokumentasi Terkait
+
+- [Firmware utama](../pakan_ikan/README.md)
+- [Panduan kalibrasi](../../docs/CALIBRATION.md)
+- [Troubleshooting](../../docs/TROUBLESHOOTING.md)
+- [Wiring breadboard](../../hardware/wiring/breadboard.md)
+- [Wiring PCB lubang (arsip)](../../hardware/wiring/perfboard.md)
+- [Dokumen rancangan](../../docs/DESIGN.md)
